@@ -1,3 +1,4 @@
+**Game Design Document** [📃](https://github.com/Whitegold61/BurgerSlapper/wiki/Game-Design-Document)  
 [Game Analysis](https://github.com/Whitegold61/BurgerSlapper/wiki/Game-Design-Document#game-analysis)  
 [Mission Statement](https://github.com/Whitegold61/BurgerSlapper/wiki/Game-Design-Document#mission-statement)  
 [Genre](https://github.com/Whitegold61/BurgerSlapper/wiki/Game-Design-Document#genre)  
